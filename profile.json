@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "kind": "github-profile-manifest",
   "version": 1,
-  "generatedAt": "2026-12-04T07:50:47.788Z",
+  "generatedAt": "2026-12-05T07:36:38.893Z",
   "generator": "tools/render (no third-party services)",
   "identity": {
     "handle": "Navesz",
@@ -68,7 +68,7 @@
     "currentStreak": 0,
     "longestStreak": 14,
     "avgPerWeek": 25.5,
-    "activeRepos": 13
+    "activeRepos": 10
   },
   "projects": [
     {
