@@ -146,11 +146,11 @@
         <circle cx="831.4" cy="201.48" r="20.7" fill="#7bc3fd" opacity="0.13"/>
         <circle cx="831.4" cy="201.48" r="5.75" fill="#7bc3fd"/>
       </g><g class="node" style="animation-delay:-0.23s">
-        <circle cx="722.2" cy="155.07" r="20.52" fill="#78c6fd" opacity="0.13"/>
-        <circle cx="722.2" cy="155.07" r="5.7" fill="#78c6fd"/>
+        <circle cx="722.2" cy="155.07" r="20.52" fill="#79c5fd" opacity="0.13"/>
+        <circle cx="722.2" cy="155.07" r="5.7" fill="#79c5fd"/>
       </g><g class="node" style="animation-delay:-1.08s">
-        <circle cx="848.99" cy="128.23" r="20.41" fill="#77c8fd" opacity="0.13"/>
-        <circle cx="848.99" cy="128.23" r="5.67" fill="#77c8fd"/>
+        <circle cx="848.99" cy="128.23" r="20.41" fill="#77c7fd" opacity="0.13"/>
+        <circle cx="848.99" cy="128.23" r="5.67" fill="#77c7fd"/>
       </g><g class="node" style="animation-delay:-0.89s">
         <circle cx="785.84" cy="229.48" r="18.61" fill="#60e5ff" opacity="0.13"/>
         <circle cx="785.84" cy="229.48" r="5.17" fill="#60e5ff"/>
@@ -164,8 +164,8 @@
         <circle cx="703.8" cy="198.65" r="16.49" fill="#58e5ec" opacity="0.13"/>
         <circle cx="703.8" cy="198.65" r="4.58" fill="#58e5ec"/>
       </g><g class="node" style="animation-delay:-2.84s">
-        <circle cx="819.71" cy="86.48" r="16.24" fill="#57e5ea" opacity="0.13"/>
-        <circle cx="819.71" cy="86.48" r="4.51" fill="#57e5ea"/>
+        <circle cx="819.71" cy="86.48" r="16.27" fill="#57e5ea" opacity="0.13"/>
+        <circle cx="819.71" cy="86.48" r="4.52" fill="#57e5ea"/>
       </g><g class="node" style="animation-delay:-3.74s">
         <circle cx="819.75" cy="246.15" r="16.16" fill="#57e5e9" opacity="0.13"/>
         <circle cx="819.75" cy="246.15" r="4.49" fill="#57e5e9"/>
@@ -257,7 +257,7 @@
       <line x1="56" y1="318" x2="944" y2="318" stroke="#233047" stroke-width="1"/>
       <circle cx="60" cy="333" r="3" fill="#3ddc97" class="blink"/>
       <text x="70" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
-        fill="#5a6880" letter-spacing="0.8">17 repositories mapped · rendered 2026-12-16 23:58 UTC</text>
+        fill="#5a6880" letter-spacing="0.8">17 repositories mapped · rendered 2026-12-17 05:43 UTC</text>
       <text x="944" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
         fill="#5a6880" letter-spacing="1.4">NO THIRD&#8209;PARTY WIDGETS</text>
     </g>
