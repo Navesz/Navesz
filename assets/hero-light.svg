@@ -88,9 +88,9 @@
         style="animation-delay:-1.05s"/><line x1="736.37" y1="146.12" x2="704.34" y2="170.83" stroke="#0284c7"
         stroke-width="0.7" opacity="0.156" class="flow"
         style="animation-delay:-1.4s"/><line x1="736.37" y1="146.12" x2="718.65" y2="107.56" stroke="#0284c7"
-        stroke-width="0.7" opacity="0.143" class="flow"
+        stroke-width="0.7" opacity="0.144" class="flow"
         style="animation-delay:-1.75s"/><line x1="846.55" y1="147.45" x2="847.91" y2="106.89" stroke="#0284c7"
-        stroke-width="0.7" opacity="0.146" class="flow"
+        stroke-width="0.7" opacity="0.147" class="flow"
         style="animation-delay:-2.1s"/><line x1="846.55" y1="147.45" x2="798.85" y2="138.11" stroke="#0284c7"
         stroke-width="0.7" opacity="0.185" class="flow"
         style="animation-delay:-2.45s"/><line x1="758.13" y1="224.32" x2="786.04" y2="250.22" stroke="#0284c7"
@@ -100,17 +100,17 @@
         style="animation-delay:-3.15s"/><line x1="780.39" y1="102.37" x2="797.43" y2="66.59" stroke="#0284c7"
         stroke-width="0.7" opacity="0.134" class="flow"
         style="animation-delay:-3.5s"/><line x1="865.24" y1="202.09" x2="897.82" y2="162.66" stroke="#0284c7"
-        stroke-width="0.7" opacity="0.14" class="flow"
+        stroke-width="0.7" opacity="0.141" class="flow"
         style="animation-delay:-3.85s"/><line x1="704.34" y1="170.83" x2="680.68" y2="142.68" stroke="#0284c7"
         stroke-width="0.7" opacity="0.119" class="flow"
         style="animation-delay:-4.2s"/><line x1="847.91" y1="106.89" x2="798.85" y2="138.11" stroke="#0284c7"
-        stroke-width="0.7" opacity="0.146" class="flow"
+        stroke-width="0.7" opacity="0.147" class="flow"
         style="animation-delay:-4.55s"/><line x1="786.04" y1="250.22" x2="811.99" y2="202.04" stroke="#0284c7"
         stroke-width="0.7" opacity="0.144" class="flow"
         style="animation-delay:-4.9s"/><line x1="718.65" y1="107.56" x2="680.68" y2="142.68" stroke="#0284c7"
         stroke-width="0.7" opacity="0.119" class="flow"
         style="animation-delay:-5.25s"/><line x1="897.82" y1="162.66" x2="846.55" y2="147.45" stroke="#0284c7"
-        stroke-width="0.7" opacity="0.14" class="flow"
+        stroke-width="0.7" opacity="0.141" class="flow"
         style="animation-delay:-5.6s"/><line x1="697.96" y1="224.17" x2="704.34" y2="170.83" stroke="#0284c7"
         stroke-width="0.7" opacity="0.137" class="flow"
         style="animation-delay:-5.95s"/><line x1="697.96" y1="224.17" x2="758.13" y2="224.32" stroke="#0284c7"
@@ -156,8 +156,8 @@
         <circle cx="758.13" cy="224.32" r="20.41" fill="#2764cd" opacity="0.13"/>
         <circle cx="758.13" cy="224.32" r="5.67" fill="#2764cd"/>
       </g><g class="node" style="animation-delay:-0.52s">
-        <circle cx="780.39" cy="102.37" r="18.65" fill="#0582c7" opacity="0.13"/>
-        <circle cx="780.39" cy="102.37" r="5.18" fill="#0582c7"/>
+        <circle cx="780.39" cy="102.37" r="18.65" fill="#0581c8" opacity="0.13"/>
+        <circle cx="780.39" cy="102.37" r="5.18" fill="#0581c8"/>
       </g><g class="node" style="animation-delay:-1.63s">
         <circle cx="865.24" cy="202.09" r="17.71" fill="#0285c0" opacity="0.13"/>
         <circle cx="865.24" cy="202.09" r="4.92" fill="#0285c0"/>
@@ -174,17 +174,17 @@
         <circle cx="718.65" cy="107.56" r="16.2" fill="#0388b3" opacity="0.13"/>
         <circle cx="718.65" cy="107.56" r="4.5" fill="#0388b3"/>
       </g><g class="node" style="animation-delay:-2.55s">
-        <circle cx="897.82" cy="162.66" r="15.88" fill="#0388b1" opacity="0.13"/>
-        <circle cx="897.82" cy="162.66" r="4.41" fill="#0388b1"/>
+        <circle cx="897.82" cy="162.66" r="15.91" fill="#0388b1" opacity="0.13"/>
+        <circle cx="897.82" cy="162.66" r="4.42" fill="#0388b1"/>
       </g><g class="node" style="animation-delay:-2.62s">
-        <circle cx="697.96" cy="224.17" r="15.55" fill="#0389ae" opacity="0.13"/>
-        <circle cx="697.96" cy="224.17" r="4.32" fill="#0389ae"/>
+        <circle cx="697.96" cy="224.17" r="15.59" fill="#0389ae" opacity="0.13"/>
+        <circle cx="697.96" cy="224.17" r="4.33" fill="#0389ae"/>
       </g><g class="node" style="animation-delay:-2.64s">
         <circle cx="797.43" cy="66.59" r="15.26" fill="#0389ab" opacity="0.13"/>
         <circle cx="797.43" cy="66.59" r="4.24" fill="#0389ab"/>
       </g><g class="node" style="animation-delay:-1.45s">
-        <circle cx="850.22" cy="257.01" r="14.83" fill="#038aa8" opacity="0.13"/>
-        <circle cx="850.22" cy="257.01" r="4.12" fill="#038aa8"/>
+        <circle cx="850.22" cy="257.01" r="14.83" fill="#038aa7" opacity="0.13"/>
+        <circle cx="850.22" cy="257.01" r="4.12" fill="#038aa7"/>
       </g><g class="node" style="animation-delay:-2.03s">
         <circle cx="680.68" cy="142.68" r="13.64" fill="#038c9d" opacity="0.13"/>
         <circle cx="680.68" cy="142.68" r="3.79" fill="#038c9d"/>
@@ -204,7 +204,7 @@
     <text x="976" y="303.4" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5"
       fill="#5c6b83" letter-spacing="0.6">last signal
       <tspan fill="#0284c7">prumo</tspan>
-      <tspan fill="#8493a9">· 1d ago</tspan></text>
+      <tspan fill="#8493a9">· 2d ago</tspan></text>
     <rect x="-170" y="0" width="170" height="350" fill="url(#sweep)">
       <animate attributeName="x" values="-170;1000" dur="12s" repeatCount="indefinite"/>
     </rect>
@@ -261,7 +261,7 @@
       <line x1="56" y1="318" x2="944" y2="318" stroke="#d3dcea" stroke-width="1"/>
       <circle cx="60" cy="333" r="3" fill="#059669" class="blink"/>
       <text x="70" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
-        fill="#8493a9" letter-spacing="0.8">17 repositories mapped · rendered 2026-12-18 05:11 UTC</text>
+        fill="#8493a9" letter-spacing="0.8">17 repositories mapped · rendered 2026-12-19 05:00 UTC</text>
       <text x="944" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
         fill="#8493a9" letter-spacing="1.4">NO THIRD&#8209;PARTY WIDGETS</text>
     </g>
