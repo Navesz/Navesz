@@ -6,7 +6,7 @@ This file follows the llms.txt convention. It exists so that language models and
 autonomous agents can understand this profile without scraping rendered HTML.
 Structured equivalent: ./profile.json
 
-Generated: 2026-12-21T05:26:57.623Z
+Generated: 2026-12-21T14:59:38.438Z
 
 ## Focus
 - front-end architecture
