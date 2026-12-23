@@ -1,10 +1,15 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-dark.svg" width="100%" alt="Navesz — generative profile banner rendered from live GitHub activity" />
-</picture>
+<a href="https://github.com/Navesz/mootrics">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/abduction-phone-light.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/abduction-phone-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/abduction-light.svg">
+    <img src="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/abduction-dark.svg" width="100%" alt="Navesz's contribution graph as a pasture, visited by a UFO that beams up the cows">
+  </picture>
+</a>
+
+<sub>My contribution graph has a UFO problem. <a href="https://navesz.github.io/mootrics/"><b>See what yours looks like</b></a></sub>
 
 </div>
 
@@ -13,7 +18,8 @@ manual process, or a "we've always done it by hand" workflow. Most of it lives i
 Next.js, with Node and Python doing the work underneath.
 
 Nothing on this page is a widget. No badge services, no vendor cards, no trackers: a small
-dependency-free script reads the GitHub GraphQL API and draws every pixel you see here.
+dependency-free tool I wrote, [mootrics](https://github.com/Navesz/mootrics), reads the GitHub
+GraphQL API and draws every pixel you see here.
 
 <!-- gen:snapshot -->
 > **Live snapshot** · 1360 contributions in the last 365 days · 456 commits · 220 pull requests · 9 repositories touched in the last 90 days · current streak 1 days.
@@ -47,26 +53,32 @@ Digital menu that hands the finished order off to WhatsApp. Built for a real kit
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/pulse-light.svg" />
-  <img src="assets/pulse-dark.svg" width="100%" alt="Weekly contribution activity across the last 52 weeks" />
-</picture>
+<a href="https://github.com/Navesz/mootrics">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/rhythm-phone-light.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/rhythm-phone-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/rhythm-light.svg">
+    <img src="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/rhythm-dark.svg" width="100%" alt="Weekly contribution activity across the last 52 weeks">
+  </picture>
+</a>
 
 </div>
 
-Weekly totals instead of the usual 365-square grid. Consistency has a shape, and it is much
-easier to read as a waveform than as a wall of tiny boxes.
+The same year in weekly totals. Consistency has a shape, and it is much easier to read as a
+skyline than as a field of tiny squares.
 
 ## Stack
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/spectrum-light.svg" />
-  <img src="assets/spectrum-dark.svg" width="100%" alt="Language distribution across public repositories, measured in bytes of code" />
-</picture>
+<a href="https://github.com/Navesz/mootrics">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/herd-phone-light.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/herd-phone-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/herd-light.svg">
+    <img src="https://raw.githubusercontent.com/Navesz/Navesz/mootrics/herd-dark.svg" width="100%" alt="Languages across public repositories as a herd of cows, one head for every 5% of the code">
+  </picture>
+</a>
 
 </div>
 
@@ -84,25 +96,22 @@ machine-readable layer alongside the human one.
 - **[`profile.json`](profile.json)** — the same information as structured data: stack shares,
   project summaries, live activity counters.
 
-Both are regenerated on the same schedule as the images, so an agent reading them never gets a
-stale answer.
+Both are regenerated every six hours, so an agent reading them never gets a stale answer.
 
 <details>
 <summary><b>How this profile renders itself</b></summary>
 
 <br />
 
-A scheduled GitHub Action runs [`tools/render`](tools/render) every six hours:
+Two scheduled GitHub Actions run in this repository:
 
-1. A single GraphQL query pulls public repositories, language byte counts and the contribution
-   calendar.
-2. Repositories are scored by recency, size and reach, then placed on a sunflower lattice. The
-   constellation in the banner is the shape of my public work — it drifts as that work changes.
-3. Three SVG panels are drawn from scratch in light and dark variants, with the CSS and SMIL
-   animation baked directly into each file.
-4. `llms.txt`, `profile.json` and the generated blocks in this README are rewritten.
-5. A fingerprint of the underlying data decides whether any of that gets committed, so a quiet
-   week costs zero commits instead of four a day of timestamp churn.
+1. [mootrics](https://github.com/Navesz/mootrics) reads the contribution calendar and the language
+   byte counts once a day and draws the three panels, each in dark, light and phone versions. They
+   live on their own branch as a single commit, so they never clutter this history.
+2. [`tools/render`](tools/render) runs every six hours and rewrites `llms.txt`, `profile.json` and
+   the generated blocks in this README.
+3. A fingerprint of the underlying data decides whether the text gets committed, so a quiet week
+   costs next to nothing instead of four commits a day of timestamp churn.
 
 No runtime dependencies and no external image services. If GitHub is up, this page is accurate.
 
