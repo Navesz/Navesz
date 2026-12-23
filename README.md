@@ -16,14 +16,17 @@ Nothing on this page is a widget. No badge services, no vendor cards, no tracker
 dependency-free script reads the GitHub GraphQL API and draws every pixel you see here.
 
 <!-- gen:snapshot -->
-> **Live snapshot** · 1353 contributions in the last 365 days · 450 commits · 220 pull requests · 9 repositories touched in the last 90 days · current streak 0 days.
+> **Live snapshot** · 1360 contributions in the last 365 days · 456 commits · 220 pull requests · 9 repositories touched in the last 90 days · current streak 1 days.
 >
-> Rendered 2026-12-23 13:38 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
+> Rendered 2026-12-23 19:01 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
 <!-- /gen:snapshot -->
 
 ## Selected work
 
 <!-- gen:work -->
+**[mootrics](https://github.com/Navesz/mootrics)** — `JavaScript` · updated today  
+Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime dependencies.
+
 **[rebar](https://github.com/Navesz/rebar)** — `JavaScript` · 2 ★ · updated 3mo ago  
 Repository checker and merge gate for projects written with AI agents. Audits any repository, scans versioned files for known prompt-injection signatures, and blocks the commit when a rule is ignored. Zero runtime dependencies.
 
@@ -33,7 +36,7 @@ Racing-line planner and lap-time estimator that runs in the browser. Draw or imp
 **[OpenParts](https://github.com/Navesz/openparts)** — `Svelte` · updated 3mo ago  
 Local-first parts interchange lab. Cross-reference automotive part numbers entirely in the browser, with no backend to depend on.
 
-**[Constellation](https://github.com/Navesz/constellation)** — `TypeScript` · updated 2mo ago  
+**[Constellation](https://github.com/Navesz/constellation)** — `TypeScript` · updated 3mo ago  
 An observatory for public GitHub signals — profiles, achievements and activity, measured honestly instead of gamified.
 
 **[Galegos](https://github.com/Navesz/Galegos)** — `TypeScript` · updated 3mo ago  
