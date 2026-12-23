@@ -1,0 +1,16 @@
+name: mootrics
+on:
+  schedule:
+    - cron: "8 5 * * *"
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/mootrics.yml]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Navesz/mootrics@v1
+        with:
+          panels: abduction, rhythm, herd

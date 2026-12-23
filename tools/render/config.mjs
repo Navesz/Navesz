@@ -24,6 +24,14 @@ export const identity = {
  */
 export const featured = [
   {
+    repo: "mootrics",
+    title: "mootrics",
+    blurb:
+      "Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated " +
+      "SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime " +
+      "dependencies.",
+  },
+  {
     repo: "rebar",
     title: "rebar",
     blurb:
