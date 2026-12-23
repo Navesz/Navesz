@@ -22,9 +22,9 @@ dependency-free tool I wrote, [mootrics](https://github.com/Navesz/mootrics), re
 GraphQL API and draws every pixel you see here.
 
 <!-- gen:snapshot -->
-> **Live snapshot** · 1360 contributions in the last 365 days · 456 commits · 220 pull requests · 9 repositories touched in the last 90 days · current streak 1 days.
+> **Live snapshot** · 1363 contributions in the last 365 days · 457 commits · 221 pull requests · 9 repositories touched in the last 90 days · current streak 1 days.
 >
-> Rendered 2026-12-23 19:01 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
+> Rendered 2026-12-23 22:51 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
 <!-- /gen:snapshot -->
 
 ## Selected work
@@ -36,7 +36,7 @@ Turns a GitHub contribution graph into a pasture where a UFO steals the cows. An
 **[rebar](https://github.com/Navesz/rebar)** — `JavaScript` · 2 ★ · updated 3mo ago  
 Repository checker and merge gate for projects written with AI agents. Audits any repository, scans versioned files for known prompt-injection signatures, and blocks the commit when a rule is ignored. Zero runtime dependencies.
 
-**[OpenKartline](https://github.com/Navesz/openkartline)** — `TypeScript` · updated 6d ago  
+**[OpenKartline](https://github.com/Navesz/openkartline)** — `TypeScript` · updated 7d ago  
 Racing-line planner and lap-time estimator that runs in the browser. Draw or import a kart track, pick a class, and get a baseline line, braking points and an estimated lap time — a planning estimate, not a validated one.
 
 **[OpenParts](https://github.com/Navesz/openparts)** — `Svelte` · updated 3mo ago  
@@ -45,7 +45,7 @@ Local-first parts interchange lab. Cross-reference automotive part numbers entir
 **[Constellation](https://github.com/Navesz/constellation)** — `TypeScript` · updated 3mo ago  
 An observatory for public GitHub signals — profiles, achievements and activity, measured honestly instead of gamified.
 
-**[Galegos](https://github.com/Navesz/Galegos)** — `TypeScript` · updated 3mo ago  
+**[Galegos](https://github.com/Navesz/Galegos)** — `TypeScript` · updated 4mo ago  
 Digital menu that hands the finished order off to WhatsApp. Built for a real kitchen, so it had to survive real customers.
 <!-- /gen:work -->
 

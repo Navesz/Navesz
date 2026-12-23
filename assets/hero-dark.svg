@@ -181,8 +181,8 @@
         <circle cx="710.32" cy="219.67" r="16.02" fill="#57e5e7" opacity="0.13"/>
         <circle cx="710.32" cy="219.67" r="4.45" fill="#57e5e7"/>
       </g><g class="node" style="animation-delay:-2.77s">
-        <circle cx="810.7" cy="69.23" r="15.7" fill="#56e4e4" opacity="0.13"/>
-        <circle cx="810.7" cy="69.23" r="4.36" fill="#56e4e4"/>
+        <circle cx="810.7" cy="69.23" r="15.7" fill="#56e4e5" opacity="0.13"/>
+        <circle cx="810.7" cy="69.23" r="4.36" fill="#56e4e5"/>
       </g><g class="node" style="animation-delay:-1.83s">
         <circle cx="847.24" cy="252.09" r="15.37" fill="#55e4e1" opacity="0.13"/>
         <circle cx="847.24" cy="252.09" r="4.27" fill="#55e4e1"/>
@@ -190,8 +190,8 @@
         <circle cx="689.04" cy="137.05" r="15.05" fill="#54e4de" opacity="0.13"/>
         <circle cx="689.04" cy="137.05" r="4.18" fill="#54e4de"/>
       </g><g class="node" style="animation-delay:-0.38s">
-        <circle cx="903.67" cy="140.43" r="14.54" fill="#52e3d9" opacity="0.13"/>
-        <circle cx="903.67" cy="140.43" r="4.04" fill="#52e3d9"/>
+        <circle cx="903.67" cy="140.43" r="14.51" fill="#52e3d9" opacity="0.13"/>
+        <circle cx="903.67" cy="140.43" r="4.03" fill="#52e3d9"/>
       </g><g class="node" style="animation-delay:-0.42s">
         <circle cx="731.22" cy="263" r="13.5" fill="#4fe2d0" opacity="0.13"/>
         <circle cx="731.22" cy="263" r="3.75" fill="#4fe2d0"/>
@@ -268,7 +268,7 @@
       <line x1="56" y1="318" x2="944" y2="318" stroke="#233047" stroke-width="1"/>
       <circle cx="60" cy="333" r="3" fill="#3ddc97" class="blink"/>
       <text x="70" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
-        fill="#5a6880" letter-spacing="0.8">18 repositories mapped · rendered 2026-12-23 19:01 UTC</text>
+        fill="#5a6880" letter-spacing="0.8">18 repositories mapped · rendered 2026-12-23 22:51 UTC</text>
       <text x="944" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
         fill="#5a6880" letter-spacing="1.4">NO THIRD&#8209;PARTY WIDGETS</text>
     </g>
