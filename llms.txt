@@ -6,7 +6,7 @@ This file follows the llms.txt convention. It exists so that language models and
 autonomous agents can understand this profile without scraping rendered HTML.
 Structured equivalent: ./profile.json
 
-Generated: 2026-12-23T22:51:35.147Z
+Generated: 2026-12-24T05:56:52.888Z
 
 ## Focus
 - front-end architecture
@@ -16,11 +16,11 @@ Generated: 2026-12-23T22:51:35.147Z
 - automation
 
 ## Selected projects
-- [mootrics](https://github.com/Navesz/mootrics) — Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime dependencies. (JavaScript, 0 stars, last push 2026-12-23)
+- [mootrics](https://github.com/Navesz/mootrics) — Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime dependencies. (JavaScript, 0 stars, last push 2026-12-24)
 - [rebar](https://github.com/Navesz/rebar) — Repository checker and merge gate for projects written with AI agents. Audits any repository, scans versioned files for known prompt-injection signatures, and blocks the commit when a rule is ignored. Zero runtime dependencies. (JavaScript, 2 stars, last push 2026-09-22)
-- [OpenKartline](https://github.com/Navesz/openkartline) — Racing-line planner and lap-time estimator that runs in the browser. Draw or import a kart track, pick a class, and get a baseline line, braking points and an estimated lap time — a planning estimate, not a validated one. (TypeScript, 0 stars, last push 2026-12-16)
+- [OpenKartline](https://github.com/Navesz/openkartline) — Racing-line planner and lap-time estimator that runs in the browser. Draw or import a kart track, pick a class, and get a baseline line, braking points and an estimated lap time — a planning estimate, not a validated one. (TypeScript, 0 stars, last push 2026-12-24)
 - [OpenParts](https://github.com/Navesz/openparts) — Local-first parts interchange lab. Cross-reference automotive part numbers entirely in the browser, with no backend to depend on. (Svelte, 0 stars, last push 2026-09-05)
-- [Constellation](https://github.com/Navesz/constellation) — An observatory for public GitHub signals — profiles, achievements and activity, measured honestly instead of gamified. (TypeScript, 0 stars, last push 2026-09-24)
+- [Constellation](https://github.com/Navesz/constellation) — An observatory for public GitHub signals — profiles, achievements and activity, measured honestly instead of gamified. (TypeScript, 0 stars, last push 2026-12-24)
 - [Galegos](https://github.com/Navesz/Galegos) — Digital menu that hands the finished order off to WhatsApp. Built for a real kitchen, so it had to survive real customers. (TypeScript, 0 stars, last push 2026-08-25)
 
 ## Stack signal (share of public code, by bytes)
@@ -33,9 +33,9 @@ Generated: 2026-12-23T22:51:35.147Z
 - Other: 0.4%
 
 ## Activity (rolling 365 days)
-- contributions: 1363
-- commits: 457
-- pull requests: 221
+- contributions: 1372
+- commits: 459
+- pull requests: 228
 - issues: 30
 - public repositories: 19
 - longest streak: 14 days
