@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="1000" height="180"
   role="img" aria-label="Language distribution across public repositories, measured in bytes of code">
-  <title>Language spectrum — JavaScript leads with 54.3%</title>
+  <title>Language spectrum — JavaScript leads with 55.5%</title>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a0f1c"/>
@@ -36,21 +36,21 @@
   <rect x="56" y="56" width="888" height="28" rx="14"
     fill="#0e1526" stroke="#233047" stroke-width="1"/>
   <g clip-path="url(#rounded)">
-    <g class="wipe"><rect x="56" y="56" width="480.37" height="28"
-          fill="#f1e05a"/><rect x="538.37" y="56" width="335.96" height="28"
-          fill="#5690d0"/><rect x="876.33" y="56" width="32.37" height="28"
-          fill="#9976ba"/><rect x="910.7" y="56" width="22.2" height="28"
-          fill="#598bb5"/><rect x="934.9" y="56" width="1.48" height="28"
-          fill="#ff3e00"/><rect x="938.38" y="56" width="1" height="28"
-          fill="#e86c4d"/><rect x="940.77" y="56" width="1.24" height="28"
+    <g class="wipe"><rect x="56" y="56" width="490.55" height="28"
+          fill="#f1e05a"/><rect x="548.55" y="56" width="330.24" height="28"
+          fill="#5690d0"/><rect x="880.79" y="56" width="29.96" height="28"
+          fill="#9976ba"/><rect x="912.75" y="56" width="18.88" height="28"
+          fill="#598bb5"/><rect x="933.63" y="56" width="2.88" height="28"
+          fill="#e86c4d"/><rect x="938.51" y="56" width="1" height="28"
+          fill="#ff3e00"/><rect x="941.35" y="56" width="1" height="28"
           fill="#5ee7ff"/></g>
-    <g class="fade"><text x="296.2" y="73.6"
+    <g class="fade"><text x="301.3" y="73.6"
         text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700"
         fill="#08101f"
-        >54.3%</text><text x="706.4" y="73.6"
+        >55.5%</text><text x="713.7" y="73.6"
         text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700"
         fill="#ffffff"
-        >38.1%</text></g>
+        >37.4%</text></g>
   </g>
 
   <g>
@@ -58,35 +58,35 @@
         <text x="71" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">JavaScript</text>
         <text x="148" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">54.3%</text>
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">55.5%</text>
       </g><g>
         <circle cx="212.5" cy="114" r="4" fill="#5690d0"/>
         <text x="223.5" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">TypeScript</text>
         <text x="300.5" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">38.1%</text>
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">37.4%</text>
       </g><g>
         <circle cx="365" cy="114" r="4" fill="#9976ba"/>
         <text x="376" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">CSS</text>
         <text x="404.7" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">3.9%</text>
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">3.6%</text>
       </g><g>
         <circle cx="462.3" cy="114" r="4" fill="#598bb5"/>
         <text x="473.3" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">Python</text>
         <text x="522.7" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">2.7%</text>
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">2.4%</text>
       </g><g>
-        <circle cx="580.3" cy="114" r="4" fill="#ff3e00"/>
+        <circle cx="580.3" cy="114" r="4" fill="#e86c4d"/>
         <text x="591.3" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
-          fill="#e8eefb">Svelte</text>
-        <text x="640.7" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">0.4%</text>
-      </g><g>
-        <circle cx="698.3" cy="114" r="4" fill="#e86c4d"/>
-        <text x="709.3" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">HTML</text>
+        <text x="626.9" y="118"
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">0.6%</text>
+      </g><g>
+        <circle cx="684.5" cy="114" r="4" fill="#ff3e00"/>
+        <text x="695.5" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
+          fill="#e8eefb">Svelte</text>
         <text x="744.9" y="118"
           font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">0.3%</text>
       </g><g>
@@ -94,12 +94,12 @@
         <text x="813.5" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"
           fill="#e8eefb">Other</text>
         <text x="856" y="118"
-          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">0.4%</text>
+          font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5a6880">0.3%</text>
       </g>
 
   <line x1="56" y1="142" x2="944" y2="142" stroke="#233047" stroke-width="1"/>
   <text x="56" y="163" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="0.8"
-    fill="#5a6880">7.0M bytes across 18 public repositories</text>
+    fill="#5a6880">8.6M bytes across 19 public repositories</text>
   <text x="944" y="163" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
     letter-spacing="1.4" fill="#5a6880">PRIMARY · JAVASCRIPT</text>
 </svg>
