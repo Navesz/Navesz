@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "kind": "github-profile-manifest",
   "version": 1,
-  "generatedAt": "2026-12-24T13:43:34.519Z",
+  "generatedAt": "2026-12-24T22:47:40.828Z",
   "generator": "tools/render (no third-party services)",
   "identity": {
     "handle": "Navesz",
@@ -23,45 +23,45 @@
     "spectrum": [
       {
         "name": "JavaScript",
-        "share": 0.5547,
-        "bytes": 4769380
+        "share": 0.561,
+        "bytes": 5054906
       },
       {
         "name": "TypeScript",
-        "share": 0.3741,
-        "bytes": 3217080
+        "share": 0.3689,
+        "bytes": 3324025
       },
       {
         "name": "CSS",
-        "share": 0.036,
-        "bytes": 309447
+        "share": 0.0366,
+        "bytes": 329694
       },
       {
         "name": "Python",
-        "share": 0.0235,
+        "share": 0.0224,
         "bytes": 202144
       },
       {
         "name": "HTML",
-        "share": 0.0055,
+        "share": 0.0052,
         "bytes": 47295
       },
       {
         "name": "Svelte",
-        "share": 0.0032,
+        "share": 0.0031,
         "bytes": 27525
       },
       {
         "name": "Other",
-        "share": 0.003,
+        "share": 0.0028,
         "bytes": 25635
       }
     ]
   },
   "activity": {
-    "contributions": 1530,
-    "commits": 601,
-    "pullRequests": 243,
+    "contributions": 1533,
+    "commits": 602,
+    "pullRequests": 245,
     "issues": 30,
     "publicRepos": 20,
     "languages": 12,
@@ -107,7 +107,7 @@
         "nodejs",
         "pre-commit"
       ],
-      "lastPush": "2026-12-24T13:43:19Z"
+      "lastPush": "2026-12-24T14:54:35Z"
     },
     {
       "name": "OpenKartline",
@@ -126,7 +126,7 @@
         "vehicle-dynamics",
         "fastapi"
       ],
-      "lastPush": "2026-12-24T13:39:41Z"
+      "lastPush": "2026-12-24T15:05:39Z"
     },
     {
       "name": "OpenParts",
