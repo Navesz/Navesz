@@ -24,25 +24,25 @@ GraphQL API and draws every pixel you see here.
 <!-- gen:snapshot -->
 > **Live snapshot** · 1533 contributions in the last 365 days · 602 commits · 245 pull requests · 12 repositories touched in the last 90 days · current streak 0 days.
 >
-> Rendered 2026-12-27 05:35 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
+> Rendered 2026-12-28 06:12 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
 <!-- /gen:snapshot -->
 
 ## Selected work
 
 <!-- gen:work -->
-**[mootrics](https://github.com/Navesz/mootrics)** — `JavaScript` · updated 3d ago  
+**[mootrics](https://github.com/Navesz/mootrics)** — `JavaScript` · updated 4d ago  
 Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime dependencies.
 
-**[rebar](https://github.com/Navesz/rebar)** — `JavaScript` · 2 ★ · updated 2d ago  
+**[rebar](https://github.com/Navesz/rebar)** — `JavaScript` · 2 ★ · updated 3d ago  
 Repository checker and merge gate for projects written with AI agents. Audits any repository, scans versioned files for known prompt-injection signatures, and blocks the commit when a rule is ignored. Zero runtime dependencies.
 
-**[OpenKartline](https://github.com/Navesz/openkartline)** — `TypeScript` · updated 2d ago  
+**[OpenKartline](https://github.com/Navesz/openkartline)** — `TypeScript` · updated 3d ago  
 Racing-line planner and lap-time estimator that runs in the browser. Draw or import a kart track, pick a class, and get a baseline line, braking points and an estimated lap time — a planning estimate, not a validated one.
 
 **[OpenParts](https://github.com/Navesz/openparts)** — `Svelte` · updated 3mo ago  
 Local-first parts interchange lab. Cross-reference automotive part numbers entirely in the browser, with no backend to depend on.
 
-**[Constellation](https://github.com/Navesz/constellation)** — `TypeScript` · updated 2d ago  
+**[Constellation](https://github.com/Navesz/constellation)** — `TypeScript` · updated 3d ago  
 An observatory for public GitHub signals — profiles, achievements and activity, measured honestly instead of gamified.
 
 **[Galegos](https://github.com/Navesz/Galegos)** — `TypeScript` · updated 4mo ago  
