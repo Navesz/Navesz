@@ -137,10 +137,10 @@
               <animate attributeName="opacity" values="0.6;0" dur="3.4s"
                 begin="0s" repeatCount="indefinite"/>
             </circle><g class="node" style="animation-delay:-2.82s">
-        <circle cx="764.05" cy="185.28" r="23.69" fill="#652fd8" opacity="0.13"/>
-        <circle cx="764.05" cy="185.28" r="6.58" fill="#652fd8"/>
-      </g><circle cx="764.05" cy="185.28" r="6.58" fill="none" stroke="#652fd8" stroke-width="0.9">
-              <animate attributeName="r" values="6.58;25.58" dur="3.4s"
+        <circle cx="764.05" cy="185.28" r="23.65" fill="#652fd8" opacity="0.13"/>
+        <circle cx="764.05" cy="185.28" r="6.57" fill="#652fd8"/>
+      </g><circle cx="764.05" cy="185.28" r="6.57" fill="none" stroke="#652fd8" stroke-width="0.9">
+              <animate attributeName="r" values="6.57;25.57" dur="3.4s"
                 begin="1.1s" repeatCount="indefinite"/>
               <animate attributeName="opacity" values="0.6;0" dur="3.4s"
                 begin="1.1s" repeatCount="indefinite"/>
@@ -159,11 +159,11 @@
         <circle cx="739.09" cy="150.29" r="23.18" fill="#5b37d6" opacity="0.13"/>
         <circle cx="739.09" cy="150.29" r="6.44" fill="#5b37d6"/>
       </g><g class="node" style="animation-delay:-2.79s">
-        <circle cx="846.37" cy="146.35" r="23.15" fill="#5a38d6" opacity="0.13"/>
-        <circle cx="846.37" cy="146.35" r="6.43" fill="#5a38d6"/>
+        <circle cx="846.37" cy="146.35" r="23.11" fill="#5a38d6" opacity="0.13"/>
+        <circle cx="846.37" cy="146.35" r="6.42" fill="#5a38d6"/>
       </g><g class="node" style="animation-delay:-2.92s">
-        <circle cx="760.28" cy="219" r="23.04" fill="#583ad6" opacity="0.13"/>
-        <circle cx="760.28" cy="219" r="6.4" fill="#583ad6"/>
+        <circle cx="760.28" cy="219" r="23" fill="#583ad5" opacity="0.13"/>
+        <circle cx="760.28" cy="219" r="6.39" fill="#583ad5"/>
       </g><g class="node" style="animation-delay:-1.53s">
         <circle cx="773.4" cy="98.1" r="22.93" fill="#563bd5" opacity="0.13"/>
         <circle cx="773.4" cy="98.1" r="6.37" fill="#563bd5"/>
@@ -174,23 +174,23 @@
         <circle cx="707.52" cy="184.66" r="19.26" fill="#1177c9" opacity="0.13"/>
         <circle cx="707.52" cy="184.66" r="5.35" fill="#1177c9"/>
       </g><g class="node" style="animation-delay:-3.92s">
-        <circle cx="834.8" cy="88.7" r="16.7" fill="#0287b7" opacity="0.13"/>
-        <circle cx="834.8" cy="88.7" r="4.64" fill="#0287b7"/>
+        <circle cx="834.8" cy="88.7" r="16.7" fill="#0287b8" opacity="0.13"/>
+        <circle cx="834.8" cy="88.7" r="4.64" fill="#0287b8"/>
       </g><g class="node" style="animation-delay:-2.21s">
         <circle cx="811.23" cy="251.33" r="15.8" fill="#0388b0" opacity="0.13"/>
         <circle cx="811.23" cy="251.33" r="4.39" fill="#0388b0"/>
       </g><g class="node" style="animation-delay:-3.92s">
-        <circle cx="714.01" cy="104.12" r="15.55" fill="#0389ae" opacity="0.13"/>
-        <circle cx="714.01" cy="104.12" r="4.32" fill="#0389ae"/>
+        <circle cx="714.01" cy="104.12" r="15.59" fill="#0389ae" opacity="0.13"/>
+        <circle cx="714.01" cy="104.12" r="4.33" fill="#0389ae"/>
       </g><g class="node" style="animation-delay:-3.86s">
         <circle cx="896.46" cy="164.46" r="15.55" fill="#0389ae" opacity="0.13"/>
         <circle cx="896.46" cy="164.46" r="4.32" fill="#0389ae"/>
       </g><g class="node" style="animation-delay:-0.26s">
-        <circle cx="714.07" cy="222.87" r="15.23" fill="#0389ab" opacity="0.13"/>
-        <circle cx="714.07" cy="222.87" r="4.23" fill="#0389ab"/>
+        <circle cx="714.07" cy="222.87" r="15.26" fill="#0389ab" opacity="0.13"/>
+        <circle cx="714.07" cy="222.87" r="4.24" fill="#0389ab"/>
       </g><g class="node" style="animation-delay:-0.65s">
-        <circle cx="781.9" cy="68.82" r="14.9" fill="#038aa8" opacity="0.13"/>
-        <circle cx="781.9" cy="68.82" r="4.14" fill="#038aa8"/>
+        <circle cx="781.9" cy="68.82" r="14.94" fill="#038aa8" opacity="0.13"/>
+        <circle cx="781.9" cy="68.82" r="4.15" fill="#038aa8"/>
       </g><g class="node" style="animation-delay:-1.82s">
         <circle cx="856.01" cy="246.62" r="14.58" fill="#038aa5" opacity="0.13"/>
         <circle cx="856.01" cy="246.62" r="4.05" fill="#038aa5"/>
@@ -216,7 +216,7 @@
     <text x="976" y="303.4" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5"
       fill="#5c6b83" letter-spacing="0.6">last signal
       <tspan fill="#0284c7">assay</tspan>
-      <tspan fill="#8493a9">· 1d ago</tspan></text>
+      <tspan fill="#8493a9">· 2d ago</tspan></text>
     <rect x="-170" y="0" width="170" height="350" fill="url(#sweep)">
       <animate attributeName="x" values="-170;1000" dur="12s" repeatCount="indefinite"/>
     </rect>
@@ -273,7 +273,7 @@
       <line x1="56" y1="318" x2="944" y2="318" stroke="#d3dcea" stroke-width="1"/>
       <circle cx="60" cy="333" r="3" fill="#059669" class="blink"/>
       <text x="70" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
-        fill="#8493a9" letter-spacing="0.8">19 repositories mapped · rendered 2026-12-30 06:09 UTC</text>
+        fill="#8493a9" letter-spacing="0.8">19 repositories mapped · rendered 2026-12-31 06:08 UTC</text>
       <text x="944" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
         fill="#8493a9" letter-spacing="1.4">NO THIRD&#8209;PARTY WIDGETS</text>
     </g>
