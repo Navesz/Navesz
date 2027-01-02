@@ -24,13 +24,13 @@ GraphQL API and draws every pixel you see here.
 <!-- gen:snapshot -->
 > **Live snapshot** · 1533 contributions in the last 365 days · 602 commits · 245 pull requests · 11 repositories touched in the last 90 days · current streak 0 days.
 >
-> Rendered 2027-01-01 19:46 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
+> Rendered 2027-01-02 05:58 UTC by [`tools/render`](tools/render) — every number and every pixel above comes from the GitHub GraphQL API, not from a third-party badge service.
 <!-- /gen:snapshot -->
 
 ## Selected work
 
 <!-- gen:work -->
-**[mootrics](https://github.com/Navesz/mootrics)** — `JavaScript` · updated 8d ago  
+**[mootrics](https://github.com/Navesz/mootrics)** — `JavaScript` · updated 9d ago  
 Turns a GitHub contribution graph into a pasture where a UFO steals the cows. Animated SVGs for profile READMEs, drawn by a GitHub Action in your own repository. Zero runtime dependencies.
 
 **[rebar](https://github.com/Navesz/rebar)** — `JavaScript` · 2 ★ · updated 8d ago  
